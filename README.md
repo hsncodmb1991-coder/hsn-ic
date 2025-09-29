@@ -43,7 +43,10 @@
         <a class="btn" href="#">قريبًا</a>
       </div>
     </div>
-    <!DOCTYPE html>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8" />
@@ -108,7 +111,13 @@ const QUESTIONS = [
 ];
 
 // ====== 10 فوائد ======
-const BENEFITS = ["بر الوالدين من أعظم القربات.",
+const BENEFITS = [
+  "الإخلاص شرط لقبول العمل.",
+  "اللسان أخطر الجوارح ويجب حفظه.",
+  "الأمر بالمعروف والنهي عن المنكر من شعائر الإسلام.",
+  "السلام شعار المسلمين وفيه نشر المودة.",
+  "غض البصر يحفظ القلب من الشهوات.",
+  "بر الوالدين من أعظم القربات.",
   "المساجد بيوت الله لها آداب خاصة.",
   "الذكر والدعاء حياة القلوب.",
   "التوبة النصوح سبب لمغفرة الذنوب.",
@@ -133,7 +142,7 @@ QUESTIONS.forEach((q,i)=>{
 
 const bWrap = document.getElementById('benefits');
 BENEFITS.forEach((b,i)=>{
-  bWrap.innerHTML += <div class="benefit">${i+1} - ${b}</div>;
+  bWrap.innerHTML += `<div class="benefit">${i+1} - ${b}</div>`;
 });
 
 document.getElementById('about').innerHTML = ABOUT;
@@ -150,13 +159,5 @@ tabs.forEach(btn=>btn.addEventListener('click',()=>{
 // الأسئلة أول صفحة
 document.getElementById('questions').style.display='grid';
 </script>
-</body>
-</html>
-  "الإخلاص شرط لقبول العمل.",
-  "اللسان أخطر الجوارح ويجب حفظه.",
-  "الأمر بالمعروف والنهي عن المنكر من شعائر الإسلام.",
-  "السلام شعار المسلمين وفيه نشر المودة.",
-  "غض البصر يحفظ القلب من الشهوات.",
-  </div>
 </body>
 </html>
